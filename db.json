@@ -1,0 +1,121 @@
+{
+  "clientes": [
+    {
+      "nome": "Alexsandro Santos",
+      "cpf": "12554114721",
+      "email": "ale14@gmail.com",
+      "id": "JDTUMereFwU"
+    },
+    {
+      "nome": "Alessandro da Silva",
+      "cpf": "18683397789",
+      "email": "casi@gmail.com",
+      "id": "O-ECcxL_Dvg"
+    },
+    {
+      "nome": "Jose Rico",
+      "cpf": "11122233398",
+      "email": "rico@teste.com",
+      "id": "2zw8zCqkrRM"
+    },
+    {
+      "nome": "Joao Lucas",
+      "cpf": "33322233398",
+      "email": "joao@teste.com",
+      "id": "uRijvwjU_cU"
+    }
+  ],
+  "contas": [
+    {
+      "numero": 9160,
+      "clienteId": "JDTUMereFwU",
+      "tipo": "Corrente",
+      "saldo": 4999,
+      "status": "Ativa",
+      "id": "rEbL3LS-2A8"
+    },
+    {
+      "numero": 3203,
+      "clienteId": "O-ECcxL_Dvg",
+      "tipo": "Poupança",
+      "saldo": 9999,
+      "status": "Ativa",
+      "id": "6HMvTpf9y_M"
+    },
+    {
+      "numero": 5563,
+      "clienteId": "2zw8zCqkrRM",
+      "tipo": "Corrente",
+      "saldo": 999999,
+      "status": "Ativa",
+      "id": "hsNcGhE4EOs"
+    },
+    {
+      "numero": 8872,
+      "clienteId": "uRijvwjU_cU",
+      "tipo": "Poupança",
+      "saldo": 100000000,
+      "status": "Ativa",
+      "id": "NR5p0HMfxSg"
+    }
+  ],
+  "transacoes": [
+    {
+      "contaId": "rEbL3LS-2A8",
+      "tipo": "Depósito",
+      "valor": 5000,
+      "novoSaldo": 5000,
+      "data": "30/03/2026, 20:17:01",
+      "id": "KoKz6KQ9XkM"
+    },
+    {
+      "contaId": "6HMvTpf9y_M",
+      "tipo": "Depósito",
+      "valor": 10000,
+      "novoSaldo": 10000,
+      "data": "30/03/2026, 20:17:22",
+      "id": "a19zy5jV_3M"
+    },
+    {
+      "contaId": "hsNcGhE4EOs",
+      "tipo": "Depósito",
+      "valor": 1000000,
+      "novoSaldo": 1000000,
+      "data": "30/03/2026, 20:27:41",
+      "id": "uB3_CtzsDLw"
+    },
+    {
+      "contaId": "rEbL3LS-2A8",
+      "tipo": "Saque",
+      "valor": 1,
+      "novoSaldo": 4999,
+      "data": "30/03/2026, 20:28:09",
+      "id": "pXqd6LQOxOw"
+    },
+    {
+      "contaId": "6HMvTpf9y_M",
+      "tipo": "Saque",
+      "valor": 1,
+      "novoSaldo": 9999,
+      "data": "30/03/2026, 20:28:21",
+      "id": "NNMhzKZfJL8"
+    },
+    {
+      "contaId": "hsNcGhE4EOs",
+      "tipo": "Saque",
+      "valor": 1,
+      "novoSaldo": 999999,
+      "data": "30/03/2026, 20:28:31",
+      "id": "dNBL_Dlz7Gs"
+    },
+    {
+      "contaId": "NR5p0HMfxSg",
+      "tipo": "Depósito",
+      "valor": 100000000,
+      "novoSaldo": 100000000,
+      "data": "30/03/2026, 21:35:01",
+      "id": "oW8tUKOXuzM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

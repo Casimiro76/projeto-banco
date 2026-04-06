@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banco do Povo</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header>
+    <h1>Banco do Povo</h1>
+    <button id="btn-tema">Tema</button>
+  </header>
+
+  <main>
+    <section>
+      <div class="header-section">
+        <h2>Clientes</h2>
+        <button class="btn-toggle" data-target="cont-cli">Ocultar</button>
+      </div>
+      <form id="form-cliente">
+        <input type="hidden" id="cliente-id">
+        <input type="text" id="nome" placeholder="Nome Completo" required>
+        <input type="text" id="cpf" placeholder="CPF" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <button type="submit" class="btn-primario">Salvar</button>
+      </form>
+      <div id="cont-cli">
+        <input type="text" id="busca-nome" placeholder="🔍 Filtrar por nome...">
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>CPF</th>
+              <th>Email</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="lista-clientes"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <div class="header-section">
+        <h2>Contas</h2>
+        <button class="btn-toggle" data-target="cont-acc">Ocultar</button>
+      </div>
+      <form id="form-conta">
+        <select id="select-cliente" required>
+          <option value="">Selecione o Cliente</option>
+        </select>
+        <select id="tipo-conta">
+          <option value="Corrente">Corrente</option>
+          <option value="Poupança">Poupança</option>
+        </select>
+        <button type="submit" class="btn-primario">Abrir Conta</button>
+      </form>
+      <div id="cont-acc">
+        <table>
+          <thead>
+            <tr>
+              <th>Nº Conta</th>
+              <th>Cliente</th>
+              <th>Saldo</th>
+              <th>Status</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="lista-contas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <div class="header-section">
+        <h2>Transações</h2>
+        <button class="btn-toggle" data-target="cont-tx">Ocultar</button>
+      </div>
+      <form id="form-transacao">
+        <select id="select-conta" required>
+          <option value="">Selecione a Conta</option>
+        </select>
+        <select id="tipo-op">
+          <option value="Depósito">Depósito</option>
+          <option value="Saque">Saque</option>
+        </select>
+        <input type="number" id="valor-op" placeholder="Valor R$" step="0.01" required>
+        <button type="submit" class="btn-primario">Confirmar</button>
+      </form>
+      <div id="cont-tx">
+        <table>
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Conta</th>
+              <th>Tipo</th>
+              <th>Valor</th>
+              <th>Saldo Final</th>
+            </tr>
+          </thead>
+          <tbody id="lista-transacoes"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Consulta por CPF</h2>
+      <div class="busca-extrato-container">
+        <input type="text" id="input-busca-extrato" placeholder="Digite o CPF do cliente...">
+        <button id="btn-buscar-extrato" class="btn-primario">Consultar</button>
+      </div>
+      <div id="resultado-extrato" class="hidden">
+        <div class="info-cliente-topo">
+          <p><strong>Nome:</strong> <span id="ext-nome"></span></p>
+          <p><strong>Conta:</strong> <span id="ext-conta"></span></p>
+          <p><strong>Saldo:</strong> R$ <span id="ext-saldo"></span></p>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Tipo</th>
+              <th>Valor</th>
+              <th>Saldo</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-extrato"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
